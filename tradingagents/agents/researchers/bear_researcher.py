@@ -41,7 +41,7 @@ Last bull argument: {current_response}
 Use this information to deliver a compelling bear argument, refute the bull's claims, and engage in a dynamic debate that demonstrates the risks and weaknesses of investing in the {target_label}.
 """ + get_language_instruction()
 
-        response = llm.invoke(prompt)
+        response = llm.invoke(prompt, timeout=300)
 
         argument = f"Bear Analyst: {response.content}"
 

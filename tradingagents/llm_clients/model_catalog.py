@@ -175,6 +175,14 @@ MODEL_OPTIONS: ProviderModeOptions = {
             ("Custom model ID", "custom"),
         ],
     },
+    "custom": {
+        "quick": [
+            ("Combo Cheap", "cb-cheap"),
+        ],
+        "deep": [
+            ("Combo Pro", "cb-pro"),
+        ],
+    },
 }
 
 
